@@ -32,7 +32,7 @@
       kAr: 'أسمنت بورتلاندي عادي · جودة تصدير', kEn: 'Ordinary Portland Cement · Export quality',
       dAr: OPC_D_AR.replace('سابقة الصب', 'مسبقة الصب'), dEn: OPC_D_EN, fAr: OPC_F_AR, fEn: OPC_F_EN, spec: SPEC_OPC }
   };
-  const ORDER = ['bagc4', 'bagc5', 'bagc3', 'bagc1', 'bagc6'];
+  const ORDER = ['bagc4', 'bagc5', 'bagc3', 'bagc1'];
   const img = k => `assets/products/${k}.webp`;
 
   const V = {};

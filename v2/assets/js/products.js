@@ -1,5 +1,5 @@
-/* Egyptian Cement · products (v13.2)
-   Official 2D bag mockups + descriptions from "EC Products.pdf".
+/* Egyptian Cement · products (v15)
+   Official bag mockups as real 3D bags (bags3d.js), front and back + descriptions from "EC Products.pdf".
    ECP.open(key) opens the product sheet; ECP.data holds the copy (AR/EN). */
 (function () {
   const AR = () => document.documentElement.lang !== 'en';
@@ -32,7 +32,7 @@
       kAr: 'أسمنت بورتلاندي عادي · جودة تصدير', kEn: 'Ordinary Portland Cement · Export quality',
       dAr: OPC_D_AR.replace('سابقة الصب', 'مسبقة الصب'), dEn: OPC_D_EN, fAr: OPC_F_AR, fEn: OPC_F_EN, spec: SPEC_OPC }
   };
-  const ORDER = ['bagc4', 'bagc5', 'bagc3', 'bagc1'];
+  const ORDER = ['bagc4', 'bagc5', 'bagc3', 'bagc1', 'bagc6'];
   const img = k => `assets/products/${k}.webp`;
 
   const V = {};
@@ -40,7 +40,7 @@
     const el = document.createElement('div');
     el.className = 'v3d psheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'psName');
     el.innerHTML = `<div class="v3bg psbg"></div><div class="v3in psin">
-      <div class="v3stage psstage"><div class="psfloor"></div><img class="psimg" alt=""><span class="psexp" hidden><span class="ar">جودة تصدير</span><span class="en">Export quality</span></span>
+      <div class="v3stage psstage"><div class="psfloor"></div><div class="pshost"><img class="psimg" alt=""></div><div class="psflip" hidden><button type="button" data-f="front"><span class="ar">الوجه</span><span class="en">Front</span></button><button type="button" data-f="back"><span class="ar">الظهر</span><span class="en">Back</span></button></div><span class="psexp" hidden><span class="ar">جودة تصدير</span><span class="en">Export quality</span></span>
         <div class="v3nav psnav"><button class="v3p psp" aria-label="Previous">‹</button><div class="v3dots psdots"></div><button class="v3n psn" aria-label="Next">›</button></div></div>
       <aside class="v3info psinfo"><span class="v3tag pstag"></span><h3 id="psName" class="v3name psname"></h3><p class="pskind"></p>
         <div class="v3grade psgrade" dir="ltr"><b>42.5</b><em>N</em><small></small></div>
@@ -50,13 +50,14 @@
         <div class="v3pk pspk"><div><b>50 kg</b><span class="ar">أكياس</span><span class="en">Bags</span></div><div><b>Jumbo</b><span class="ar">أكياس جامبو</span><span class="en">Jumbo bags</span></div><div><b>Bulk</b><span class="ar">سائب</span><span class="en">Bulk</span></div></div>
         <div class="v3act psact"><a class="btn btn-p" href="#products" data-psclose><span class="ar">الأسعار والطلب</span><span class="en">Prices &amp; order</span></a></div>
       </aside><button class="v3x psx" aria-label="Close">✕</button></div>`;
-    document.body.appendChild(el); V.el = el; V.img = el.querySelector('.psimg'); V.dots = el.querySelector('.psdots');
+    document.body.appendChild(el); V.el = el; V.img = el.querySelector('.psimg'); V.dots = el.querySelector('.psdots'); V.flip = el.querySelector('.psflip');
+    V.flip.querySelectorAll('button').forEach(b => b.onclick = () => { V.b3.face(b.dataset.f); mark(b.dataset.f); });
     ORDER.forEach(k => { const b = document.createElement('button'); b.setAttribute('aria-label', P[k].en); b.onclick = () => show(k, ORDER.indexOf(k) > V.idx ? 1 : -1); V.dots.appendChild(b); });
     el.querySelector('.psx').onclick = close; el.querySelector('.psbg').onclick = close; el.querySelector('[data-psclose]').onclick = close;
     el.querySelector('.psp').onclick = () => step(-1); el.querySelector('.psn').onclick = () => step(1);
     addEventListener('keydown', e => { if (!el.classList.contains('on')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') step(AR() ? -1 : 1); if (e.key === 'ArrowLeft') step(AR() ? 1 : -1); });
     // swipe on touch
-    let sx = null; const st = el.querySelector('.psstage');
+    let sx = null; const st = el.querySelector('.psinfo');
     st.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
     st.addEventListener('touchend', e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) step((dx < 0) === AR() ? -1 : 1); });
   }
@@ -72,11 +73,15 @@
     e.style.setProperty('--bc', d.col); V.img.alt = `${d.en} ${d.tag}`;
     [...V.dots.children].forEach((b, i) => b.classList.toggle('on', ORDER[i] === k));
   }
+  const mark = f => V.flip.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
   function show(k, dir) {
     V.idx = ORDER.indexOf(k); V.key = k; fill(k);
     const info = V.el.querySelector('.psinfo'); info.classList.remove('sw'); void info.offsetWidth; info.classList.add('sw');
     V.img.classList.remove('in'); V.img.style.setProperty('--dx', (dir || 0) * 40 + 'px'); void V.img.offsetWidth;
     V.img.src = img(k); V.img.classList.add('in');
+    if (V.b3 === undefined) { V.b3 = window.EC3D && EC3D.mount ? EC3D.mount(V.img.parentElement, k, { hi: true, drag: true }) : null; V.flip.hidden = !V.b3; if (V.b3) V.b3.spin(2600); }
+    else if (V.b3) { V.b3.set(k); V.b3.spin(1500); }
+    if (V.b3) mark('front');
   }
   function step(d) { show(ORDER[(V.idx + d + ORDER.length) % ORDER.length], d); }
   function open(k) {

@@ -1669,6 +1669,27 @@ header.s .burger{border-color:var(--line2);color:var(--ink900)}
 .hshelf.idle .sb .sbi{filter:none}
 .hshelf.idle .sb.on .sbi{transform:translateY(-8px) scale(1.04)!important}
 @media (max-width:600px){.hsb{gap:6px!important}.sb .sbc,html[lang=en] .sb .sbc{font-size:.68rem;margin-top:12px}.sb .sbc em,html[lang=en] .sb .sbc em,.sbc .sbx,.sb.on .sbc .sbx{display:block}.sbc .sbx::before{content:none}}
+
+/* v17 contact line, vacancies */
+#contact .ch2{max-width:760px;margin:36px auto 14px}
+#contact .ch2+.ct{margin-top:0}
+.ch2 a{transition:border-color .25s}.ch2 a:hover{border-color:var(--g600)}
+.ch2 b{font-size:1.15rem;overflow-wrap:anywhere;unicode-bidi:isolate}
+html[dir=rtl] .ch2 b{text-align:right}
+.fcon{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px}
+.fcon a{color:#F2F6EF;font-weight:700;font-size:1rem}
+.fcon a:hover{color:var(--lime2)}
+.jobs.one{grid-template-columns:1fr}
+.jobs.one .perks{grid-template-columns:repeat(4,1fr)}
+.jobnone[hidden]{display:none}
+.jobnone{border:1px dashed var(--line2);border-radius:14px;padding:34px 24px;text-align:center;background:var(--paper)}
+#careers .jobnone b{display:block;font-family:var(--fh);font-weight:900;font-size:1.25rem;color:var(--ink900);margin-bottom:6px}
+#careers .jobnone span{color:var(--ink500)}
+#careers .job p{margin:8px 0 0;color:var(--ink700);font-size:.95rem;line-height:1.75;max-width:75ch;white-space:pre-line}
+#careers .job small{display:block;margin-top:6px;color:var(--ink500);font-size:.85rem}
+#careers .job .mini{flex:none}
+@media(max-width:900px){.jobs.one .perks{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.job{flex-direction:column;align-items:flex-start}}
 </style>
 <script>window.SITE={"locations":[{"g":["سوهاج · المصنع","Sohag · Plant"],"items":[[["مصنع أسمنت المصريين · جهينة","Egyptian Cement plant · Gehina"],["المنطقة الصناعية غرب جهينة، طريق رئيس المتوحدين، سوهاج","West Gehina Industrial Zone, Sohag"],"26.6561948,31.3191341",16,"m","0x1445eb890bc0e7e7:0x3f2438a1dc3a24b9","مصنع أسمنت المصريين جهينة"]]},{"g":["القاهرة · المقر الرئيسي","Cairo · Head office"],"items":[[["المقر الرئيسي","Head office"],["43-43أ طريق العين السخنة، القطامية، التجمع الثالث، القاهرة","43-43A Ain Sokhna Rd, Katameya, 3rd Settlement, Cairo"],"29.9728486,31.3773854",17,"m","0x14583b3719453583:0xf29099b6f74d59","اسمنت المصريين"]]},{"g":["أسيوط · خدمة العملاء","Assiut · Customer service"],"items":[[["مكتب خدمة العملاء · أسيوط","Customer service office · Assiut"],["شارع الجمهورية، برج سراي الحمد، الدور الثالث (أعلى توكيل أورانج)، أسيوط","Al-Gomhoreya St., Saray Al-Hamd Tower, 3rd floor (above the Orange dealer), Assiut"],"27.1846475,31.1860081",18,"m","","برج سرايا الحمد، أسيوط","https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D8%A3%D8%B3%D9%8A%D9%88%D8%B7&query_place_id=ChIJc7vZBwALRRQRZ5Iggn_ArQQ"]]}]}</script>
 <meta name="robots" content="noindex, nofollow">
@@ -2059,12 +2080,9 @@ header.s .burger{border-color:var(--line2);color:var(--ink900)}
   <div class="wrap">
     <span class="eyebrow rv"><i></i><span class="ar" data-k="careers.1" data-l="ar">الوظائف</span><span class="en" data-k="careers.1" data-l="en">Careers</span></span>
     <h2 class="rv d1"><span class="ar" data-k="careers.2" data-l="ar">ابنِ مستقبلك معنا</span><span class="en" data-k="careers.2" data-l="en">Build your future with us</span></h2>
-    <div class="jobs">
+    <div class="jobs one">
       <div class="rv">
-        <div class="job"><div><b><span class="ar" data-k="careers.3" data-l="ar">مهندس عمليات إنتاج</span><span class="en" data-k="careers.3" data-l="en">Production process engineer</span></b><span><span class="ar" data-k="careers.4" data-l="ar">المصنع · سوهاج · دوام كامل</span><span class="en" data-k="careers.4" data-l="en">Plant · Sohag · Full-time</span></span></div><a class="mini" href="#apply"><span class="ar" data-k="careers.5" data-l="ar">تقدّم</span><span class="en" data-k="careers.5" data-l="en">Apply</span></a></div>
-        <div class="job"><div><b><span class="ar" data-k="careers.6" data-l="ar">فني صيانة ميكانيكية</span><span class="en" data-k="careers.6" data-l="en">Mechanical maintenance technician</span></b><span><span class="ar" data-k="careers.7" data-l="ar">المصنع · سوهاج · دوام كامل</span><span class="en" data-k="careers.7" data-l="en">Plant · Sohag · Full-time</span></span></div><a class="mini" href="#apply"><span class="ar" data-k="careers.8" data-l="ar">تقدّم</span><span class="en" data-k="careers.8" data-l="en">Apply</span></a></div>
-        <div class="job"><div><b><span class="ar" data-k="careers.9" data-l="ar">أخصائي مبيعات، الصعيد</span><span class="en" data-k="careers.9" data-l="en">Sales specialist, Upper Egypt</span></b><span><span class="ar" data-k="careers.10" data-l="ar">المبيعات · أسيوط/سوهاج</span><span class="en" data-k="careers.10" data-l="en">Sales · Assiut/Sohag</span></span></div><a class="mini" href="#apply"><span class="ar" data-k="careers.11" data-l="ar">تقدّم</span><span class="en" data-k="careers.11" data-l="en">Apply</span></a></div>
-        <div class="pend"><span class="ar" data-k="careers.12" data-l="ar">وظائف توضيحية، تُستبدل بالشواغر الفعلية من الموارد البشرية</span><span class="en" data-k="careers.12" data-l="en">Illustrative roles, replace with actual vacancies from HR</span></div>
+        <div id="jobList"><div class="jobnone"><b><span class="ar" data-k="careers.30" data-l="ar">لا توجد وظائف متاحة حالياً</span><span class="en" data-k="careers.30" data-l="en">No open positions at the moment</span></b><span class="ar" data-k="careers.31" data-l="ar">نعلن هنا عن الوظائف الجديدة فور فتح باب التقديم.</span><span class="en" data-k="careers.31" data-l="en">New vacancies are announced here as soon as applications open.</span></div></div>
         <div class="perks">
           <div><b><span class="ar" data-k="careers.13" data-l="ar">برنامج حديثي التخرج</span><span class="en" data-k="careers.13" data-l="en">Graduate programme</span></b><span class="ar" data-k="careers.14" data-l="ar">تدريب عملي داخل المصنع</span><span class="en" data-k="careers.14" data-l="en">Hands-on training at the plant</span></div>
           <div><b><span class="ar" data-k="careers.15" data-l="ar">تدريب الطلاب</span><span class="en" data-k="careers.15" data-l="en">Student internships</span></b><span class="ar" data-k="careers.16" data-l="ar">صيفي لطلاب الهندسة</span><span class="en" data-k="careers.16" data-l="en">Summer, for engineering students</span></div>
@@ -2072,14 +2090,7 @@ header.s .burger{border-color:var(--line2);color:var(--ink900)}
           <div><b><span class="ar" data-k="careers.19" data-l="ar">تقنية حديثة</span><span class="en" data-k="careers.19" data-l="en">Modern technology</span></b><span class="ar" data-k="careers.20" data-l="ar">أحدث خط إنتاج في مصر</span><span class="en" data-k="careers.20" data-l="en">Egypt's newest line</span></div>
         </div>
       </div>
-      <form class="f rv d1" id="apply" data-form="cv">
-        <h4><span class="ar" data-k="careers.21" data-l="ar">قدّم طلبك</span><span class="en" data-k="careers.21" data-l="en">Apply now</span></h4>
-        <div class="row2"><div><label><span class="ar" data-k="careers.22" data-l="ar">الاسم</span><span class="en" data-k="careers.22" data-l="en">Name</span></label><input required=""></div><div><label><span class="ar" data-k="careers.23" data-l="ar">الموبايل</span><span class="en" data-k="careers.23" data-l="en">Mobile</span></label><input required="" type="tel"></div></div>
-        <label><span class="ar" data-k="careers.24" data-l="ar">البريد الإلكتروني</span><span class="en" data-k="careers.24" data-l="en">Email</span></label><input required="" type="email">
-        <label><span class="ar" data-k="careers.25" data-l="ar">مجال العمل</span><span class="en" data-k="careers.25" data-l="en">Field</span></label><select><option>Production / الإنتاج</option><option>Maintenance / الصيانة</option><option>Quality / الجودة</option><option>Sales / المبيعات</option><option>Finance / المالية</option><option>IT</option><option>HSE / السلامة</option></select>
-        <label><span class="ar" data-k="careers.26" data-l="ar">السيرة الذاتية (PDF)</span><span class="en" data-k="careers.26" data-l="en">CV (PDF)</span></label><label class="drop"><input type="file" accept=".pdf,.doc,.docx" hidden=""><span class="ar" data-k="careers.27" data-l="ar">اضغط لرفع الملف</span><span class="en" data-k="careers.27" data-l="en">Click to upload</span></label>
-        <button class="btn btn-p"><span class="ar" data-k="careers.28" data-l="ar">إرسال الطلب</span><span class="en" data-k="careers.28" data-l="en">Submit application</span></button>
-      </form>
+      
     </div>
   </div>
 </section>
@@ -2089,6 +2100,7 @@ header.s .burger{border-color:var(--line2);color:var(--ink900)}
   <div class="wrap">
     <span class="eyebrow rv"><i></i><span class="ar" data-k="contact.1" data-l="ar">تواصل معنا</span><span class="en" data-k="contact.1" data-l="en">Contact us</span></span>
     <h2 class="rv d1"><span class="ar" data-k="contact.2" data-l="ar">من القاهرة إلى قلب الصعيد</span><span class="en" data-k="contact.2" data-l="en">From Cairo to the heart of Upper Egypt</span></h2>
+    <div class="chan ch2 rv d1"><a href="tel:15775"><b class="num" dir="ltr">15775</b><span class="ar" data-k="contact.13" data-l="ar">الخط الساخن</span><span class="en" data-k="contact.13" data-l="en">Hotline</span></a><a href="mailto:info@egyptian-cement.com"><b dir="ltr">info@egyptian-cement.com</b><span class="ar" data-k="contact.16" data-l="ar">البريد العام</span><span class="en" data-k="contact.16" data-l="en">General email</span></a></div>
     <div class="ct">
       <form class="f rv" data-form="contact" id="cform">
         <h4><span class="ar" data-k="contact.3" data-l="ar">أرسل رسالتك للإدارة المختصة</span><span class="en" data-k="contact.3" data-l="en">Send your message to the right team</span></h4>
@@ -2108,6 +2120,7 @@ header.s .burger{border-color:var(--line2);color:var(--ink900)}
 <footer><div class="wrap">
   <div class="fg5">
     <div><div class="flogo" role="img" aria-label="أسمنت المصريين · Egyptian Cement"><svg class="eclogo" viewBox="0 0 1060 292" aria-hidden="true"><use href="#ecLogo"></use></svg></div><p><span class="ar" data-k="footer.1" data-l="ar">شركة أسمنت المصريين هي شركة وطنية حديثة النشأة متخصصة في صناعة الأسمنت ومواد البناء، تنتج منتجات الأسمنت الأفضل جودة في مصنعها الجديد والأول للأسمنت في محافظة سوهاج.</span><span class="en" data-k="footer.1" data-l="en">Egyptian Cement is a newly established national company specialising in cement and building materials. It produces the highest-quality cement products at its new plant, the first cement plant in Sohag Governorate.</span></p>
+      <div class="fcon"><a href="tel:15775" dir="ltr">15775</a><a href="mailto:info@egyptian-cement.com" dir="ltr">info@egyptian-cement.com</a></div>
       <div class="soc" id="socLinks"><a href="https://www.facebook.com/EgyptianCement1/" data-soc="facebook" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7.5v4H10v8h4v-8h3l.5-4H14V8.6c0-.4.2-.6.6-.6Z"></path></svg></a><a href="https://linkedin.com/company/egyptian-cement-company-s-a-e-" data-soc="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 9h3.6v11H4.5zM6.3 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM10.4 9h3.4v1.6c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.3 2.3 4.3 5.4V20h-3.6v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20h-3.7z"></path></svg></a><a href="https://www.youtube.com/@%D8%A3%D8%B3%D9%85%D9%86%D8%AA%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86" data-soc="youtube" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8ZM10 15V9l5.2 3Z"></path></svg></a><a href="https://www.instagram.com/egyptiancement/" data-soc="instagram" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm4.9-8a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 3.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 5.3 5.3 4 8 3.9c1-.1 1.3-.1 4-.1Z"></path></svg></a><a href="#" data-soc="x" aria-label="X" target="_blank" rel="noopener" hidden=""><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3.5h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4-5.6 6.4H1.9l7.3-8.3L1.5 3.5h6.4l4.4 5.9Zm-1.1 16.2h1.7L7.1 5.2H5.3Z"></path></svg></a><a href="#" data-soc="tiktok" aria-label="TikTok" target="_blank" rel="noopener" hidden=""><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.7 3.5 3.9 3.7v3.1a7 7 0 0 1-3.9-1.2v6.3a5.9 5.9 0 1 1-5.9-5.9h.6v3.2a2.8 2.8 0 1 0 2.2 2.7V3Z"></path></svg></a></div></div>
     <div><h5><span class="ar" data-k="footer.2" data-l="ar">الشركة</span><span class="en" data-k="footer.2" data-l="en">Company</span></h5><ul><li><a href="#about"><span class="ar" data-k="footer.3" data-l="ar">من نحن</span><span class="en" data-k="footer.3" data-l="en">About</span></a></li><li><a href="#ceo"><span class="ar" data-k="footer.4" data-l="ar">القيادة</span><span class="en" data-k="footer.4" data-l="en">Leadership</span></a></li><li><a href="#plant"><span class="ar" data-k="footer.5" data-l="ar">المصنع</span><span class="en" data-k="footer.5" data-l="en">The plant</span></a></li><li><a href="#esg"><span class="ar" data-k="footer.6" data-l="ar">الاستدامة</span><span class="en" data-k="footer.6" data-l="en">Sustainability</span></a></li><li><a href="#careers"><span class="ar" data-k="footer.7" data-l="ar">الوظائف</span><span class="en" data-k="footer.7" data-l="en">Careers</span></a></li></ul></div>
     <div><h5><span class="ar" data-k="footer.8" data-l="ar">العملاء</span><span class="en" data-k="footer.8" data-l="en">Customers</span></h5><ul><li><a href="#products"><span class="ar" data-k="footer.9" data-l="ar">المنتجات</span><span class="en" data-k="footer.9" data-l="en">Products</span></a></li><li><a href="#app"><span class="ar" data-k="footer.10" data-l="ar">تطبيق EC</span><span class="en" data-k="footer.10" data-l="en">EC App</span></a></li><li><a href="#dealers"><span class="ar" data-k="footer.11" data-l="ar">أين تجدنا</span><span class="en" data-k="footer.11" data-l="en">Locations</span></a></li><li><a href="#export"><span class="ar" data-k="footer.12" data-l="ar">التصدير</span><span class="en" data-k="footer.12" data-l="en">Export</span></a></li><li><a href="#app"><span class="ar" data-k="footer.13" data-l="ar">الموردون</span><span class="en" data-k="footer.13" data-l="en">Suppliers</span></a></li></ul></div>
@@ -2525,4 +2538,5 @@ addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
   b.hidden=true});})();
 </script>
 <script>(()=>{let n=0;document.querySelectorAll('form[data-form] label:not(.drop)').forEach(l=>{const c=l.nextElementSibling;if(c&&/^(INPUT|SELECT|TEXTAREA)$/.test(c.tagName)){c.id=c.id||'fld'+(++n);l.htmlFor=c.id}});document.querySelectorAll('.drop input').forEach(i=>i.setAttribute('aria-label',i.closest('.drop').previousElementSibling?.textContent.trim()||'file'))})()</script>
+<script>(()=>{const L=document.getElementById('jobList');if(!L)return;const t=new Date(Date.now()+72e5).toISOString().slice(0,10);L.querySelectorAll('.job[data-until]').forEach(j=>{if(j.dataset.until<t)j.remove()});const n=L.querySelector('.jobnone');if(n)n.hidden=!!L.querySelector('.job')})()</script>
 </body></html>
